@@ -1,0 +1,21 @@
+[project]
+name = "sunna"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Nocturnalx", email = "nocturnal@utladal.com" }
+]
+requires-python = ">=3.12, <3.13"
+dependencies = [
+    "HueBLE==2.4.1",
+    "fastapi",
+    "uvicorn[standard]",
+]
+
+[project.scripts]
+sunna = "sunna.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
